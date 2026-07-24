@@ -14,7 +14,7 @@ const testimonials = [
     role: 'Member',
   },
   {
-    text: 'The youth programs here are incredible. I have grown so much in their faith and character.',
+    text: 'The youth programs here are incredible. I have grown so much in faith and character.',
     author: 'Bro. Benedict Peters',
     role: 'member',
   },
