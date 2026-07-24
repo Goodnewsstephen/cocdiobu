@@ -4,35 +4,35 @@ import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
 
 const testimonials = [
   {
-    text: "I found a true family here. When I moved to Port Harcourt, COC Diobu became my home away from home. The love is real.",
-    author: "Deacon Douglas Ehefia",
-    role: "Deacon"
+    text: 'I found a true family here. When I moved to Port Harcourt, COC Diobu became my home away from home. The love is real.',
+    author: 'Deacon Douglas Ehefia',
+    role: 'Deacon',
   },
   {
     text: "The sound teaching of the gospel has transformed my life. I finally understand my purpose in God's kingdom.",
-    author: "Sis. Joy Iluman",
-    role: "Member"
+    author: 'Sis. Joy Iluman',
+    role: 'Member',
   },
   {
-    text: "The youth programs here are incredible. My children have grown so much in their faith and character.",
-    author: "Bro. Benedict Peters",
-    role: "Parent"
+    text: 'The youth programs here are incredible. I have grown so much in their faith and character.',
+    author: 'Bro. Benedict Peters',
+    role: 'member',
   },
   {
-    text: "Being part of this community has strengthened my faith in ways I never imagined. The fellowship here is truly inspiring and uplifting.",
-    author: "Sis Meekness Udoka",
-    role: "Member"
+    text: 'Being part of this community has strengthened my faith in ways I never imagined. The fellowship here is truly inspiring and uplifting.',
+    author: 'Sis Meekness Udoka',
+    role: 'Member',
   },
   {
-    text: "Serving in the church has brought so much joy into my life. We are united in Christ and dedicated to lifting each other up.",
-    author: "Deacon Emue Godgift",
-    role: "Deacon"
+    text: 'Serving in the church has brought so much joy into my life. We are united in Christ and dedicated to lifting each other up.',
+    author: 'Deacon Emue Godgift',
+    role: 'Deacon',
   },
   {
-    text: "The welcoming spirit and sincere worship at COC Diobu make every Sunday a blessing. It is wonderful to grow spiritually alongside such loving brethren.",
-    author: "Bro Goodnews Stephen",
-    role: "Member"
-  }
+    text: 'The welcoming spirit and sincere worship at COC Diobu make every Sunday a blessing. It is wonderful to grow spiritually alongside such loving brethren.',
+    author: 'Bro Goodnews Stephen',
+    role: 'Member',
+  },
 ];
 
 export default function Testimonials() {
