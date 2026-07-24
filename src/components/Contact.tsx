@@ -125,7 +125,7 @@ export default function Contact() {
                   type="text" 
                   name="name"
                   id="name"
-                  placeholder="John Doe" 
+                  placeholder="John Emmanuel" 
                   autoComplete="name"
                   className="w-full bg-black/50 border border-white/10 rounded-2xl px-6 py-4 focus:outline-none focus:border-amber-500 transition-colors text-white"
                   required
@@ -151,7 +151,7 @@ export default function Contact() {
                     type="tel" 
                     name="phone"
                     id="phone"
-                    placeholder="0800 000 0000" 
+                    placeholder="08067600123" 
                     autoComplete="tel"
                     className="w-full bg-black/50 border border-white/10 rounded-2xl px-6 py-4 focus:outline-none focus:border-amber-500 transition-colors text-white"
                     required
