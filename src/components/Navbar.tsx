@@ -64,7 +64,7 @@ export default function Navbar() {
           </a>
 
           <div className="hidden lg:flex items-center space-x-8">
-            
+            <a
               href="/#hero"
               className="relative text-sm font-medium hover:text-amber-500 transition-colors py-1 group"
             >
@@ -73,7 +73,7 @@ export default function Navbar() {
                 className={`absolute left-0 bottom-0 w-full h-[2px] bg-amber-500 transition-transform duration-300 origin-left ${(location.pathname === '/' && activeSection === '') || activeSection === 'home' ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}
               ></span>
             </a>
-            
+            <a
               href="/#about"
               className="relative text-sm font-medium hover:text-amber-500 transition-colors py-1 group"
             >
@@ -82,7 +82,7 @@ export default function Navbar() {
                 className={`absolute left-0 bottom-0 w-full h-[2px] bg-amber-500 transition-transform duration-300 origin-left ${activeSection === 'about' ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}
               ></span>
             </a>
-            
+            <a
               href="/#values"
               className="relative text-sm font-medium hover:text-amber-500 transition-colors py-1 group"
             >
@@ -91,7 +91,7 @@ export default function Navbar() {
                 className={`absolute left-0 bottom-0 w-full h-[2px] bg-amber-500 transition-transform duration-300 origin-left ${activeSection === 'values' ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}
               ></span>
             </a>
-            
+            <a
               href="/#gallery"
               className="relative text-sm font-medium hover:text-amber-500 transition-colors py-1 group"
             >
@@ -100,7 +100,7 @@ export default function Navbar() {
                 className={`absolute left-0 bottom-0 w-full h-[2px] bg-amber-500 transition-transform duration-300 origin-left ${activeSection === 'gallery' ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}
               ></span>
             </a>
-            
+            <a
               href="/#blog"
               className="relative text-sm font-medium hover:text-amber-500 transition-colors py-1 group"
             >
@@ -109,7 +109,7 @@ export default function Navbar() {
                 className={`absolute left-0 bottom-0 w-full h-[2px] bg-amber-500 transition-transform duration-300 origin-left ${activeSection === 'blog' ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}
               ></span>
             </a>
-            
+            <a
               href="/#contact"
               className="relative text-sm font-medium hover:text-amber-500 transition-colors py-1 group"
             >
@@ -118,7 +118,7 @@ export default function Navbar() {
                 className={`absolute left-0 bottom-0 w-full h-[2px] bg-amber-500 transition-transform duration-300 origin-left ${activeSection === 'contact' ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}
               ></span>
             </a>
-            
+            <a
               href="/#contact"
               className="bg-amber-600 hover:bg-amber-700 text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all"
             >
@@ -131,31 +131,22 @@ export default function Navbar() {
               onClick={() => setIsOpen(!isOpen)}
               className="text-white bg-neutral-900 p-2 rounded-md relative w-10 h-10 focus:outline-none flex items-center justify-center border border-white/10 hover:bg-neutral-800 transition-colors"
             >
-              <AnimatePresence mode="wait" initial={false}>
-                {isOpen ? (
-                  <motion.div
-                    key="x"
-                    initial={{ opacity: 0, rotate: -90 }}
-                    animate={{ opacity: 1, rotate: 0 }}
-                    exit={{ opacity: 0, rotate: 90 }}
-                    transition={{ duration: 0.3 }}
-                    className="absolute"
-                  >
-                    <X size={24} />
-                  </motion.div>
-                ) : (
-                  <motion.div
-                    key="menu"
-                    initial={{ opacity: 0, rotate: 90 }}
-                    animate={{ opacity: 1, rotate: 0 }}
-                    exit={{ opacity: 0, rotate: -90 }}
-                    transition={{ duration: 0.3 }}
-                    className="absolute"
-                  >
-                    <Menu size={24} />
-                  </motion.div>
-                )}
-              </AnimatePresence>
+              <motion.div
+                initial={false}
+                animate={{ opacity: isOpen ? 0 : 1, rotate: isOpen ? 90 : 0 }}
+                transition={{ duration: 0.3 }}
+                className="absolute"
+              >
+                <Menu size={24} />
+              </motion.div>
+              <motion.div
+                initial={false}
+                animate={{ opacity: isOpen ? 1 : 0, rotate: isOpen ? 0 : -90 }}
+                transition={{ duration: 0.3 }}
+                className="absolute"
+              >
+                <X size={24} />
+              </motion.div>
             </button>
           </div>
         </div>
@@ -189,42 +180,42 @@ export default function Navbar() {
                 </button>
               </div>
               <div className="flex flex-col px-8 py-4 space-y-8 flex-1 justify-center -mt-20">
-                
+                <a
                   href="/#hero"
                   onClick={() => setIsOpen(false)}
                   className="text-2xl font-display font-medium hover:text-amber-500 transition-colors transform hover:translate-x-2 duration-300"
                 >
                   Home
                 </a>
-                
+                <a
                   href="/#about"
                   onClick={() => setIsOpen(false)}
                   className="text-2xl font-display font-medium hover:text-amber-500 transition-colors transform hover:translate-x-2 duration-300"
                 >
                   About Us
                 </a>
-                
+                <a
                   href="/#values"
                   onClick={() => setIsOpen(false)}
                   className="text-2xl font-display font-medium hover:text-amber-500 transition-colors transform hover:translate-x-2 duration-300"
                 >
                   Values
                 </a>
-                
+                <a
                   href="/#gallery"
                   onClick={() => setIsOpen(false)}
                   className="text-2xl font-display font-medium hover:text-amber-500 transition-colors transform hover:translate-x-2 duration-300"
                 >
                   Gallery
                 </a>
-                
+                <a
                   href="/#blog"
                   onClick={() => setIsOpen(false)}
                   className="text-2xl font-display font-medium hover:text-amber-500 transition-colors transform hover:translate-x-2 duration-300"
                 >
                   Blog
                 </a>
-                
+                <a
                   href="/#contact"
                   onClick={() => setIsOpen(false)}
                   className="text-2xl font-display font-medium hover:text-amber-500 transition-colors transform hover:translate-x-2 duration-300"
@@ -232,7 +223,7 @@ export default function Navbar() {
                   Contact Us
                 </a>
                 <div className="pt-8 border-t border-white/10">
-                  
+                  <a
                     href="/#contact"
                     onClick={() => setIsOpen(false)}
                     className="block w-full bg-amber-600 text-white px-5 py-4 rounded-full text-xl font-semibold text-center hover:bg-amber-700 transition-colors"
